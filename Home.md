@@ -3,7 +3,7 @@ PiWeatherShield wiki!
 Reset Linux file permissions:
 
 ```
-# In project main folder`
+# In project main folder
 
 # 1. Set all to ug=rw, remove all others' permissions (removes x from everything)`
 chmod -R ug=rw,o= .`
